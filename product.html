@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Products - SR Pipes</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #f8fafc;
+      color: #222;
+    }
+
+    header {
+      background: #d5e0bc;
+      border-bottom: 1px solid #6f865c;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    header img {
+      width: 50px;
+      height: 50px;
+      border-radius: 8px;
+    }
+
+    header nav a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+      margin: 0 10px;
+    }
+
+    header nav a:hover {
+      color: #0077cc;
+      text-decoration: underline;
+    }
+
+    .cta {
+      background: #0077cc;
+      color: white;
+      padding: 8px 14px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .cta:hover {
+      background: #005fa3;
+    }
+
+    /* Product grid */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    /* Base product card */
+    .product {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      border-radius: 14px;
+    }
+
+    .product img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 12px;
+    }
+
+    .product h3 {
+      margin: 6px 0;
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .product .price {
+      display: inline-block;
+      font-weight: 700;
+      margin-bottom: 10px;
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    .product ul {
+      text-align: left;
+      font-size: 14px;
+      margin: 10px 0;
+      color: #444;
+    }
+
+    .buy-btn {
+      background: #28a745;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    .buy-btn:hover {
+      background: #218838;
+      transform: scale(1.05);
+    }
+
+    /* Unique Box Styles */
+    .steel {
+      background: linear-gradient(135deg, #ecfdf5, #ffffff);
+      border: 3px solid #34d399;
+      box-shadow: 0 5px 15px rgba(52, 211, 153, 0.3);
+      border-radius: 20px 4px 20px 4px;
+    }
+
+    .pvc {
+      background: linear-gradient(145deg, #e0f2ff, #ffffff);
+      border: 2px solid #3b82f6;
+      box-shadow: 0 6px  18px rgba(59, 130, 246, 0.2);
+      border-radius: 10px;
+    }
+
+    .water {
+      background: linear-gradient(135deg, #e0f7ff, #ffffff);
+      border: 2px solid #06b6d4;
+      box-shadow: 0 8px 20px rgba(6, 182, 212, 0.25);
+      border-radius: 50px 10px 50px 10px;
+    }
+
+    .gi {
+      background: linear-gradient(145deg, #fff9eb, #ffffff);
+      border: 2px double #f59e0b;
+      box-shadow: 0 8px 18px rgba(245, 158, 11, 0.25);
+      border-radius: 8px 30px 8px 30px;
+    }
+
+    .cp {
+      background: linear-gradient(145deg, #fff0f7, #ffffff);
+      border: 2px solid #ec4899;
+      box-shadow: 0 5px 18px rgba(236, 72, 153, 0.25);
+      border-radius: 16px;
+      transform: rotateZ(0deg);
+    }
+
+    .product:hover {
+      transform: translateY(-6px) scale(1.02);
+    }
+
+    footer {
+      background: #333;
+      color: #eee;
+      text-align: center;
+      padding: 30px 10px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="./image/logo.jpg" alt="SR Pipes Logo" />
+    </div>
+    <nav>
+      <a href="index.html#home">Home</a>
+      <a href="product.html" style="color:#0077cc;">Products</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="order.html" class="cta">Order Now</a>
+  </header>
+
+  <!-- Products -->
+  <section id="products">
+    <h2 style="text-align:center;">Our Products</h2>
+    <div class="product-grid">
+
+      <!-- Steel Pipe -->
+      <div class="product steel">
+        <img src="./image/steel-tubes.png" alt="Steel Pipe" />
+        <h3>Steel Pipe</h3>
+        <span class="price" style="background:#dcfce7;color:#15803d;">₹62</span>
+        <p>Durable and reliable for plumbing and construction.</p>
+        <ul>
+          <li>Material: Carbon Steel</li>
+          <li>Sizes: 1/2" to 6"</li>
+          <li>Finish: Galvanized / Black</li>
+          <li>Bulk orders available</li>
+        </ul>
+        <a href="order.html?item=Steel%20Pipe&price=62" class="buy-btn">Buy Now</a>
+      </div>
+
+      <!-- PVC Pipe -->
+      <div class="product pvc">
+        <img src="./image/pvc pipe.jpg" alt="PVC Pipe" />
+        <h3>PVC Pipe</h3>
+        <span class="price" style="background:#dbeafe;color:#1e40af;">₹93</span>
+        <p>Lightweight & corrosion-resistant—perfect for water systems.</p>
+        <ul>
+          <li>Material: PVC</li>
+          <li>Sizes: 3/4" to 12"</li>
+          <li>Pressure: Up to 10 bar</li>
+          <li>Recyclable</li>
+        </ul>
+        <a href="order.html?item=PVC%20Pipe&price=93" class="buy-btn">Buy Now</a>
+      </div>
+
+      <!-- Water Tank -->
+      <div class="product water">
+        <img src="./image/water tank.jpg" alt="Water Tank" />
+        <h3>💧 Water Tank</h3>
+        <span class="price" style="background:#cffafe;color:#0e7490;">₹1,000</span>
+        <p>Flexible, long-lasting tank for homes & industries.</p>
+        <ul>
+          <li>Material: Polyethylene (PP)</li>
+          <li>Size: 104 cm Ø × 121 cm H</li>
+          <li>Capacity: 1000L</li>
+          <li>UV-Protected & Leak-proof</li>
+        </ul>
+        <a href="order.html?item=Water%20Tank&price=1000" class="buy-btn">Buy Now</a>
+      </div>
+
+      <!-- GI Pipe -->
+      <div class="product gi">
+        <img src="./image/G-I-pipe-Fittings.jpg" alt="GI Pipe and ISI Fittings" />
+        <h3>GI Pipe & ISI Fittings</h3>
+        <span class="price" style="background:#fef3c7;color:#b45309;">₹15,000</span>
+        <p>High durability with excellent thermal conductivity.</p>
+        <ul>
+          <li>Material: Galvanized Iron</li>
+          <li>Sizes: 0.5" to 6"</li>
+          <li>Rust & corrosion-resistant</li>
+          <li>ISI compliant</li>
+        </ul>
+        <a href="order.html?item=GI%20Pipe%20and%20ISI%20Fittings&price=15000" class="buy-btn">Buy Now</a>
+      </div>
+
+      <!-- CP Bathroom Fitting -->
+      <div class="product cp">
+        <img src="./image/CP Bathroom fitting.jpg" alt="CP Bathroom Fitting" />
+        <h3>CP Bathroom Fitting</h3>
+        <span class="price" style="background:#ffe4ed;color:#9d174d;">₹600</span>
+        <p>Strong, rust-resistant fittings with long service life.</p>
+        <ul>
+          <li>Material: CP Bathroom fitting</li>
+          <li>Sizes: 1/2" to 4"</li>
+          <li>Meets ASTM standards</li>
+          <li>Great for outdoor use</li>
+        </ul>
+        <a href="order.html?item=CP%20Bathroom%20Fitting&price=600" class="buy-btn">Buy Now</a>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>About SR Pipes:</strong> Leading supplier of high-quality pipes and fittings.</p>
+    <p>Email: SRpipes@gmail.com | Phone: +91 94431 88130</p>
+    <p>&copy; 2025 SR Pipes. All rights reserved.</p>
+  </footer>
+</body>
+</html>

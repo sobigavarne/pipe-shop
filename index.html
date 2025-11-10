@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pipe Shop - SR Pipes</title>
+  <link rel="stylesheet" href="style.css"> 
+  <style>
+    html{
+      scroll-behavior: smooth;
+    }
+  </style>
+  <!-- Linking CSS file -->
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="logo">
+        <img src="./image/logo.jpg" alt="SR Pipes Logo">
+      </div>
+      <div class="brand">SR Pipes</div>
+      <nav class="nav-links">
+        <a href="index.html" class="home">Home</a>
+       <a href="product.html" class="products">Products</a>
+       <a href="about.html" class="about">About</a>
+        <a href="contact.html" class="contact">Contact</a>
+        <a href="billing.html" class="billing">Billing</a>
+      </nav>
+      <a href="order.html">Order Now</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+      <h1>Welcome to SR Pipe Shop</h1>
+      <p>Your trusted source for quality pipes and fittings.</p>
+      <div class="hero-buttons">
+        <a href="#products" class="btn">View Products</a>
+        <a href="#contact" class="btn">Contact Us</a>
+        <a href="#order"><button>Order now </button></a>
+      </div>
+  </section>
+   
+  <!-- ✅ Special Offer Box -->
+  <div class="offer-box">
+    <h3>Special Offer</h3>
+    <p>Get up to 20% discount on bulk orders!</p>
+  </div>
+</section>
+
+  <!-- Products Section -->
+  <section class="container" id="products">
+    <h2>Our Products</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="./image/steel-tubes.png" alt="Pipe 1">
+        <h3>High Quality  steel Pipe</h3>
+        <p class="price">₹62</p>
+        <a href="#order" class="buy-btn">Buy Now</a>
+      </div>
+      <div class="product">
+        <img src="./image/pvc pipe.jpg" alt="Pipe 2">
+        <h3>PVC Pipe</h3>
+        <p class="price">₹93</p>
+      <a href="#order" class="buy-btn">Buy Now</a>
+      </div>
+      <div class="product">
+        <img src="./image/hdpe pipe.jpg" alt="Pipe 3">
+        <h3>HDPE Pipe</h3>
+        <p class="price">₹450</p>
+      <a href="#order" class="buy-btn">Buy Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="container" id="about">
+    <h2>Why Choose Us?</h2>
+    <div class="features">
+        <h3>Quality</h3>
+        <p>We deliver only the best pipes for your needs.</p>
+      </div>
+      <div class="feature">
+        <h3>Reliability</h3>
+        <p>Trusted by industries and households alike.</p>
+      </div>
+      <div class="feature">
+        <h3>Support</h3>
+        <p>24/7 customer support for all your queries.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="container" id="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- Order Section -->
+  <section class="container" id="order">
+    <h2>Place Your Order</h2>
+    <form action="billing.html" method="get">
+    <input type="text" placeholder="Your Name" required />
+    <input type="email" placeholder="Your Email" required />
+    <input type="text" placeholder="Product Name" required />
+    <input type="number" placeholder="Quantity" required />
+    <button type="submit">Proceed to Billing</button>
+  </form>
+</section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h4>About SR Pipes</h4>
+        <p>Leading supplier of high-quality pipes and fittings.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <p><a href="#home">Home</a> | 
+          <a href="#products">Products</a></p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Email: SRpipes@gmail.com<br> Phone: +91 9443188130</p>
+      </div>
+    </div>
+    <p>&copy; 2025 SR Pipes. All rights reserved.</p>
+  </footer>
+</body>
+</html>
